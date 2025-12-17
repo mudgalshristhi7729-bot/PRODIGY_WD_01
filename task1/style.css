@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+/* Background */
+body {
+    background: linear-gradient(120deg, #0f2027, #203a43, #2c5364);
+}
+
+/* Navigation Bar */
+nav {
+    width: 100%;
+    position: fixed;
+    top: 0;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(12px);
+    transition: 0.3s;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+nav.scrolled {
+    background: rgba(0,0,0,0.9);
+}
+
+/* Logo */
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    color: #fff;
+    text-shadow: 0 0 10px #00eaff;
+}
+
+/* Menu */
+.menu {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #ffffffcc;
+    font-size: 18px;
+    transition: 0.3s;
+    position: relative;
+}
+
+/* Hover Enhancements */
+.menu a:hover {
+    color: #00eaff;
+    text-shadow: 0 0 10px #00eaff;
+    transform: scale(1.1);
+}
+
+.menu a.active {
+    color: #ffcc00;
+    text-shadow: 0 0 10px #ffcc00;
+}
+
+/* Page Sections */
+section {
+    height: 100vh;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+section h1, h2 {
+    margin-bottom: 10px;
+    font-size: 45px;
+}
+
+section p, li {
+    font-size: 20px;
+}
+
+/* Hamburger Button */
+.hamburger {
+    display: none;
+    font-size: 32px;
+    color: white;
+    cursor: pointer;
+}
+
+/* Mobile Responsive */
+@media(max-width: 768px){
+    .menu {
+        position: fixed;
+        top: 70px;
+        right: -100%;
+        width: 250px;
+        height: auto;
+        background: rgba(0,0,0,0.85);
+        flex-direction: column;
+        padding: 20px;
+        border-radius: 12px;
+        transition: 0.4s ease;
+    }
+
+    .menu.show {
+        right: 20px;
+    }
+
+    .hamburger {
+        display: block;
+    }
+}
+
+
+
